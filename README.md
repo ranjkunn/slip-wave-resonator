@@ -28,6 +28,6 @@ No toolboxes are needed. The parameters are in a block at the top of each script
 
 The dispersion relations were derived by the authors. The gap conditions and these scripts were produced with a large language model, Claude (Anthropic), as stated in the paper.
 
-## Licence and citation
+## Citation
 
-To be added by the authors: a licence, the DOI of the paper, and the DOI of the archived copy on Zenodo.
+Please cite the paper and the archived copy of these scripts on Zenodo. The authors and title are in `CITATION.cff`.

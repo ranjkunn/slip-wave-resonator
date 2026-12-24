@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite this archive and the paper."
+title: "Slip waves beneath a resonant surface: scripts for the figures"
+type: software
+version: 1.0.1
+authors:
+  - family-names: Laddha
+    given-names: Manas
+    affiliation: "Mahindra University, Hyderabad, India"
+  - family-names: Ranjith
+    given-names: Kunnath
+    affiliation: "Mahindra University, Hyderabad, India"
+repository-code: "https://github.com/ranjkunn/slip-wave-resonator"
